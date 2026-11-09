@@ -230,7 +230,7 @@ Before delivery verify:
 - hypotheses/tests are labelled;
 - the whole eligible cohort informed the high/middle/low conclusions;
 - identical reposts are not treated as creative comparisons;
-- reliable same-topic matches have match receipts, every comparator link, and available original media;
+- reliable same-topic matches retain match receipts, every comparator link and available original media, and reconcile their main comparator with the full ranked peer ledger; the strongest comparable version leads, the highest overall version remains visible with its format/date context, and unavailable leading media retains its value and link;
 - competitor opportunities have sustained evidence plus a successful execution reference;
 - every Suggested Hook and Visual Test identifies comparable packaging evidence; exact rewrites preserve source fidelity and the focal Page's same-pillar production grammar, show intended hierarchy/line breaks, use smaller type only for a verified eyebrow/badge/qualifier/disclaimer role, stay close to the original display load unless evidence supports a redesign, and are labelled directional until rendered actual-template fit is verified; comments are used only for content needs unless an independent performance anchor is present;
 - editorial examples preserve source language and introduce no unsupported claim;
