@@ -51,7 +51,7 @@ The next-month chapter opens with broad themes worth commissioning, supported by
 
 ## 系列機會庫
 
-Apply the shared series format within 2A for HD and OS where applicable, after the relevant competitor analysis in 2C, and in every standalone competitor review using that page’s own winners. Examples of the desired leap: 杏林道 → 醫生爸媽點教仔？ / 醫生放工後 (running, bands, film extras). UrbanLife clothing and face towels → 淘寶家居安全衛生 (bedding, wipes, cookware). Use current evidence to choose fresh pitches. Keep historical dates visible and cross-platform source numbers separate. The editor view is for quick reading, with the series name, episodes and evidence only.
+Review HD, OS and each competitor separately. Show qualifying pitches in 2A, competitor takeaways in 2C, and the relevant standalone report. Use 杏林道 → doctor life stories → family or hobbies as a lateral example. UrbanLife clothing and face towels → other tested online household products illustrates repeatable sourcing. Check each product, platform and reported finding before naming it. A clinic closure with five interview questions is still one news follow-up. Keep evidence and new leads distinct. Show three leads up front, with additional verified examples and sources in 系列機會庫. Retain the existing seasonal archive process independently.
 
 ## NMG reach collection
 
