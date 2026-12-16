@@ -75,7 +75,7 @@ Create a new working folder for every review. Keep untouched exports in `source-
 
 ## Analyze as a Chief Editor
 
-Read and follow [the analysis contract](references/analysis-contract.md). Use all four methods:
+Read and follow [the analysis contract](references/analysis-contract.md). Use all four methods, then turn successful patterns into repeatable series pitches for the focal and competitor reports using the recommendation gate:
 
 - **Benchmarking**: fix comparable internal high, middle, and low sets before revealing performance.
 - **Reframing**: inspect actual media with performance hidden to generate hypotheses; video judgments come from playback, while still-image judgments use the actual image/card sequence.

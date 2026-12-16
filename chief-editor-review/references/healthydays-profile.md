@@ -16,7 +16,7 @@ Use for Healthy Days / HealthyDays 日日健康 on Facebook or Instagram. Confir
 - #hd_info
 - #hd_排行
 - #家居微運動
-- #醫學人
+- #杏林道
 - #mip
 - #healthydates
 - #HD健康Talk
@@ -25,7 +25,7 @@ Use for Healthy Days / HealthyDays 日日健康 on Facebook or Instagram. Confir
 - #故事背後或#藝人照顧故事
 - #1MHT
 
-The paired identifier `#故事背後或#藝人照顧故事` denotes one programme with alternative matching tags `#故事背後` and `#藝人照顧故事`; preserve the supplied display label until the user chooses a shorter label. Use #醫學人 as the programme display label; #杏林道 is its confirmed alternative tag. A post tagged with either belongs to the same programme, and a post with both counts once. Apply the alias to current and historical membership before programme aggregates, rankings and diagnosis. Keep this programme separate from #mip. Resolve legacy/export aliases from actual tags and record the mapping rather than assuming case or acronym equivalence.
+The paired identifier `#故事背後或#藝人照顧故事` denotes one programme with alternative matching tags `#故事背後` and `#藝人照顧故事`; preserve the supplied display label until the user chooses a shorter label. Display 杏林道 across every report, filter and dashboard. Match #醫學人 as a legacy alias and preserve original captions. A post tagged with either belongs to the same programme, and a post with both counts once. Apply the alias to current and historical membership before programme aggregates, rankings and diagnosis. Keep this programme separate from #mip. Resolve legacy/export aliases from actual tags and record the mapping rather than assuming case or acronym equivalence.
 
 #1MDT is the confirmed tag for #1分鐘醫聊室; keep it independent of #1MHT and #HD健康Talk. When the review brief identifies trial programmes, give them a visible side-by-side read of eligible volume, average interactions, subject/execution differences and the next selection decision, in addition to their switchable programme rows. Compare with available prior output rather than assuming a trial is newly launched.
 
@@ -48,6 +48,10 @@ Deliver a separate full meeting report for each requested platform, using the sh
 Use this order for HD: cross-page interaction trends → decision-month scorecard → owner Reach → topic/programme comparison → **2A owner-page diagnosis** (FB: OS health first, then HD; IG: HD) → **2B HD Top 3 / Bottom 3** together, followed by the relevant focal cases → **2C competitors and same-story comparisons** → next-month topics → methodology. HD uses the diagnosis and topic decisions in place of a recovery-breadth panel or a final three-priority Actions chapter. Set the period from the brief and use a different ranking count if requested.
 
 The next-month chapter opens with broad themes worth commissioning, supported by focal and competitor history and current diagnosis. For the executable list, select 5–10 reusable HD posts from the same platform and planning month last year. Check the source date, title, cover and angle against recent output, including the review period and any newer partial month supplied. Replace recent repeats with distinct archive choices. Keep recent and competitor examples in the synthesis. Show each archive item's original image, title link, date, KPI and concrete refresh brief in the shared four-column layout. Retain seasonal and evidence checks. If fewer qualify, show only verified items and state the shortfall.
+
+## 系列機會庫
+
+Apply the shared series format within 2A for HD and OS where applicable, after the relevant competitor analysis in 2C, and in every standalone competitor review using that page’s own winners. Examples of the desired leap: 杏林道 → 醫生爸媽點教仔？ / 醫生放工後 (running, bands, film extras). UrbanLife clothing and face towels → 淘寶家居安全衛生 (bedding, wipes, cookware). Use current evidence to choose fresh pitches. Keep historical dates visible and cross-platform source numbers separate. The editor view is for quick reading, with the series name, episodes and evidence only.
 
 ## NMG reach collection
 

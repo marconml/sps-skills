@@ -30,7 +30,7 @@ Use the page scorecard, internal Core-pillar movement and cross-page general-pil
 - headline promise and visual packaging;
 - posting volume, breakout concentration, and known distribution context.
 
-State what the evidence explains, the counterevidence, and the residual uncertainty. A large median or total difference is an observation, not its own explanation. If the approved evidence cannot distinguish editorial choices from promotion, reach, audience size, or other distribution factors, preserve the gap as unresolved and specify the next evidence needed.
+State what the evidence explains, the counterevidence, and the residual uncertainty. A large mean or total difference is an observation, not its own explanation. If the approved evidence cannot distinguish editorial choices from promotion, reach, audience size, or other distribution factors, preserve the gap as unresolved and specify the next evidence needed.
 
 For every reported editorial difference, retain one or two representative post IDs and permalinks selected after the cohort diagnosis. Prefer a matched focal/competitor pair when reliable; otherwise use the smallest set that makes the mechanism concrete. These examples illustrate the cohort conclusion and never substitute for it.
 
@@ -80,7 +80,7 @@ Choose the editorial response before drafting copy:
 
 - **Retain / replicate:** identify a supported practice and where it applies; a strong case can end with that learning.
 - **Improve within the source:** propose a concrete change supported by comparable high/middle/low or reliable same-topic packaging evidence, with the unchanged source fully delivering the revised promise.
-- **Separate commission:** recommend a new story only when the content opportunity itself has sufficient evidence and editorial value. Treat any additional research, comparison or changed angle as part of that commission, rather than a rewrite of the original post.
+- **New commission / series development:** for every focal and competitor diagnosis, start with successful stories this month and search all available history for repeats and weaker counterexamples. Compare within page, platform and format using average interaction. Count cross-posts and recycled stories once when judging independent precedents. Ask what readers return for, then change the role, life stage, setting, product, problem or combination of needs. Check whether a competitor idea fits the focal audience. Prefer feasible extensions using existing sources. Separate observed demand from proposed episodes, especially when a single hit inspires a creative leap. A viable series has a specific audience promise and five distinct, sourceable episodes. A worthwhile one-off remains a separate commission.
 - **Diagnosis only:** when no worthwhile supported action follows, keep the observation and decision-relevant uncertainty and omit the recommendation block.
 
 Internally check full-source support, headline and visual evidence separately, counterexamples, and usable assets before selecting a response. Evidence for a comparison graphic does not by itself validate a question headline; a passing mention in the caption does not necessarily support a new main promise. Record rejected drafts and missing prerequisites in working notes. Surface a prerequisite only when it materially changes an otherwise justified editor action. A Test requires a specific action worth trying and an honest rationale; an uncertain diagnosis alone does not qualify.
