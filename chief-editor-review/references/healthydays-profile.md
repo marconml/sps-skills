@@ -47,9 +47,17 @@ Deliver a separate full meeting report for each requested platform, using the sh
 
 Use this order for HD: cross-page interaction trends → decision-month scorecard → owner Reach → topic/programme comparison → **2A owner-page diagnosis** (FB: OS health first, then HD; IG: HD) → **2B HD Top 3 / Bottom 3** together, followed by the relevant focal cases → **2C competitors and same-story comparisons** → next-month topics → methodology. HD uses the diagnosis and topic decisions in place of a recovery-breadth panel or a final three-priority Actions chapter. Set the period from the brief and use a different ranking count if requested.
 
-In the dashboard calendar, keep FB and IG history separate. Use the health case scope for TOPick and Sky Post Hot Feed while preserving full-page totals. Exclude suspected promotions from editorial suggestions and retain them for review.
+In the dashboard calendar, keep FB and IG history separate. Default Hot Feed to all pages and years, selected month plus following month (December rolls to January), with a same-month toggle. Keep ranking independent of reuse eligibility. For calendar picks, show eligible HD originals and competitor adaptations separately with concrete source posts, images, dates, links and interactions. Use the health case scope for TOPick and Sky Post Hot Feed while preserving full-page totals. Exclude suspected promotions from editorial suggestions and retain them for review.
 
 The next-month chapter opens with broad themes worth commissioning, supported by focal and competitor history and current diagnosis. For the executable list, select 5–10 items from the same platform and planning month last year in two groups, HD archive refreshes and competitor ideas requiring original repackaging. Check the source date, title, cover and angle against recent output, including the review period and any newer partial month supplied. Replace recent repeats with distinct archive choices. Keep recent examples in the synthesis. Show each archive item's original image, title link, date, KPI and concrete refresh brief in the shared four-column layout. Retain seasonal and evidence checks. If fewer qualify, show only verified items and state the shortfall.
+
+## 舊稿翻炒庫
+
+On each import, group all actual HD feed publications independently for FB and IG before filtering. Check covers, OCR, story details, canonical article links and caption variants. Shared templates, generic links and similar subjects alone are weak matches. Include singletons and lower-performing repeats. Show the coverage cutoff and gaps.
+
+Use the highest single publication’s interactions on that platform, strictly above 1,400 (FB reactions + comments + shares, IG exported total). Start six calendar months from the latest social publication, clamping month-end in Hong Kong time. A weaker repeat resets that clock and keeps the earlier qualifying result. Label a last result at or below 1,400 as weak. Select still-applicable evergreen or seasonal material in 三高管理、飲食營養、長者照顧 or 重症預防. Reclassify missing tags from media. Exclude 健康新聞, advertising and expired events. Distinguish ready originals from candidates needing updates.
+
+Under 選題策劃 show read-only eligible, upcoming and history views. Surface newly eligible and next 7/30 days on the dashboard only. Apply the same eligibility to HD calendar picks and direct reuse briefs. Test 1,400 versus 1,401, cross-platform independence, a single publication, month-end and a repeat below threshold. For example, 2,017 followed by 1,375 on 25 June means eligible 25 December.
 
 ## 系列機會庫
 
